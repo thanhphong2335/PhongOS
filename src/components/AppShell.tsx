@@ -243,7 +243,7 @@ export function AppShell() {
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col bg-[#090b10] shadow-[0_0_80px_rgba(0,0,0,0.65)] sm:border-x sm:border-white/[0.06]">
       {/* Clean Minimal Top Header */}
-      <header className="sticky top-0 z-30 border-b border-white/[0.06] bg-[#090b10]/92 px-4 pb-2.5 backdrop-blur-xl safe-top">
+      <header className="sticky top-0 z-30 border-b border-white/[0.06] bg-[#090b10] px-4 pb-2.5 safe-top">
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2.5">
             <button
