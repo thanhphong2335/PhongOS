@@ -1,0 +1,25 @@
+{
+  "name": "PhongOS — Hub Cá Nhân",
+  "short_name": "PhongOS",
+  "description": "Web cá nhân đa chức năng: Theo dõi lịch tập gym, lượng thức ăn, mục tiêu hàng ngày & Gemini AI phân tích ảnh món ăn.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
